@@ -2,7 +2,7 @@
 # Contributor: Noah Vogt (noahvogt) <noah@noahvogt.com>
 # Contributor: Darren Ng <$(base64 --decode <<<'ZGFycmVuMTk5NzA4MTBAZ21haWwuY29tCg==')>
 pkgname=vpcs
-pkgver=0.8.5
+pkgver=0.8.6
 pkgrel=1
 pkgdesc="Simple virtual PC simulator"
 arch=('i686' 'x86_64' 'aarch64')
@@ -10,7 +10,7 @@ url="https://github.com/GNS3/vpcs"
 license=('BSD')
 makedepends=('make' 'gcc' 'git')
 source=("https://github.com/GNS3/${pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('1d5443366db189d50331d2b83a23bdb172568b3b77bb0890d9cc8307e58d0023')
+sha256sums=('01eb64be05b79601ff78e5e898ea08eabe16b9ba53ac89beceee6c27fb9511f2')
 
 build() {
     cd "${srcdir}/${pkgname}-${pkgver}/src"
